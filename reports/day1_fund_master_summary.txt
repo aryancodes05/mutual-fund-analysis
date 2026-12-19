@@ -1,0 +1,52 @@
+
+DAY 1 - FUND MASTER EXPLORATION REPORT
+
+1. DATASET OVERVIEW
+Total Schemes: 40
+Total Columns: 15
+Missing Values: 0 across all columns
+
+2. FUND HOUSES
+Total Unique Fund Houses: 10
+
+3. CATEGORIES
+Total Categories: 2
+Equity: 34
+Debt: 6
+
+4. SUB-CATEGORIES
+Total Unique Sub-Categories: 12
+
+Large Cap: 14
+Mid Cap: 7
+Small Cap: 6
+Liquid: 3
+Gilt: 2
+Flexi Cap: 2
+Short Duration: 1
+Value: 1
+Index/ETF: 1
+Index: 1
+Large & Mid Cap: 1
+ELSS: 1
+
+5. RISK CATEGORIES
+Total Risk Categories: 5
+
+Moderate: 16
+High: 8
+Very High: 6
+Low: 6
+Moderately High: 4
+
+6. AMFI SCHEME CODE ANALYSIS
+Total Records: 40
+Unique AMFI Codes: 40
+Duplicate AMFI Codes: 0
+
+7. DATA QUALITY OBSERVATIONS
+- No missing values found.
+- No duplicate AMFI codes found.
+- All 40 records have unique AMFI codes.
+- AMFI codes will be used to validate
+  NAV records in the next task.

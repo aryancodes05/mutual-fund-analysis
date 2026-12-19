@@ -1,0 +1,36 @@
+
+DAY 1 - DATA QUALITY SUMMARY
+
+1. FUND MASTER DATASET
+Total Records: 40
+Unique AMFI Codes: 40
+Duplicate AMFI Codes: 0
+Missing Values: 0
+
+2. NAV HISTORY DATASET
+Total Records: 46000
+Unique AMFI Codes: 40
+Missing Values: 0
+
+3. AMFI CODE VALIDATION
+Matching AMFI Codes: 40
+Fund Master Codes Missing in NAV History: 0
+NAV Codes Missing in Fund Master: 0
+
+4. DUPLICATE ANALYSIS
+Duplicate Fund Master Codes: 0
+Repeated NAV Scheme Code Occurrences: 45960
+
+Note:
+Repeated NAV scheme codes are expected because
+each scheme has multiple historical NAV records.
+They are not necessarily duplicate NAV records.
+
+5. FINAL CONCLUSION
+- All 40 Fund Master scheme codes exist in NAV History.
+- All 40 unique NAV scheme codes exist in Fund Master.
+- No missing AMFI codes were found.
+- No duplicate AMFI codes were found in Fund Master.
+- No missing values were found in either dataset.
+
+AMFI CODE VALIDATION: PASSED
